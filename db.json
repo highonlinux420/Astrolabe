@@ -1,0 +1,499 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "name": "V60 Éthiopie Yirgacheffe",
+      "type": "coffee",
+      "method": "Extraction douce V60",
+      "description": "Extraction filtre précise au ratio 1:16 mettant en valeur des notes florales de jasmin, de bergamote et de pêche blanche.",
+      "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 288,
+      "yieldUnit": "ml",
+      "difficulty": 3,
+      "prepTimeMin": 4,
+      "tags": [
+        "filtre",
+        "floral",
+        "précision",
+        "matin"
+      ],
+      "ingredients": [
+        {
+          "id": "i1-1",
+          "name": "Café moulu moyen-fin",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "id": "i1-2",
+          "name": "Eau filtrée à 93 °C",
+          "quantity": 288,
+          "unit": "ml"
+        }
+      ],
+      "createdAt": "2026-10-12T08:30:00.000Z",
+      "favorite": true
+    },
+    {
+      "id": "2",
+      "name": "Espresso Double Classique",
+      "type": "coffee",
+      "method": "Percolation haute pression",
+      "description": "Shot court et sirupeux au ratio 1:2 offrant une crème tigrée et des arômes intenses de cacao noir et de noisette grillée.",
+      "imageUrl": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 36,
+      "yieldUnit": "g",
+      "difficulty": 4,
+      "prepTimeMin": 2,
+      "tags": [
+        "espresso",
+        "corsé",
+        "classique"
+      ],
+      "ingredients": [
+        {
+          "id": "i2-1",
+          "name": "Café moulu fin",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "id": "i2-2",
+          "name": "Eau filtrée à 92 °C",
+          "quantity": 36,
+          "unit": "ml"
+        }
+      ],
+      "createdAt": "2026-10-15T09:15:00.000Z",
+      "favorite": false
+    },
+    {
+      "id": "3",
+      "name": "Cold Brew Infusion Lente",
+      "type": "coffee",
+      "method": "Macération à froid 14 h",
+      "description": "Concentré de café infusé à froid au ratio 1:8 pour une texture veloutée, sans amertume et naturellement sucrée.",
+      "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 480,
+      "yieldUnit": "ml",
+      "difficulty": 1,
+      "prepTimeMin": 10,
+      "tags": [
+        "froid",
+        "été",
+        "doux"
+      ],
+      "ingredients": [
+        {
+          "id": "i3-1",
+          "name": "Café mouture grosse",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "id": "i3-2",
+          "name": "Eau fraîche filtrée",
+          "quantity": 480,
+          "unit": "ml"
+        }
+      ],
+      "createdAt": "2026-10-18T14:00:00.000Z",
+      "favorite": true
+    },
+    {
+      "id": "4",
+      "name": "Latte Avoine & Cardamome",
+      "type": "coffee",
+      "method": "Espresso et micro-mousse",
+      "description": "Alliance réconfortante d'un double espresso équilibré, de lait d'avoine velouté et d'une pointe de cardamome verte.",
+      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 240,
+      "yieldUnit": "ml",
+      "difficulty": 2,
+      "prepTimeMin": 5,
+      "tags": [
+        "lacté",
+        "épicé",
+        "réconfort"
+      ],
+      "ingredients": [
+        {
+          "id": "i4-1",
+          "name": "Café moulu fin",
+          "quantity": 18,
+          "unit": "g"
+        },
+        {
+          "id": "i4-2",
+          "name": "Eau chaude",
+          "quantity": 36,
+          "unit": "ml"
+        },
+        {
+          "id": "i4-3",
+          "name": "Boisson végétale avoine",
+          "quantity": 180,
+          "unit": "ml"
+        },
+        {
+          "id": "i4-4",
+          "name": "Cardamome moulue",
+          "quantity": 1,
+          "unit": "dash"
+        }
+      ],
+      "createdAt": "2026-10-20T10:20:00.000Z",
+      "favorite": false
+    },
+    {
+      "id": "5",
+      "name": "Virgin Mojito du Jardin",
+      "type": "mocktail",
+      "method": "Pilon et assemblage sur glace",
+      "description": "Grand classique sans alcool à la menthe fraîche écrasée, citron vert pressé, sucre de canne et eau pétillante fine.",
+      "imageUrl": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 250,
+      "yieldUnit": "ml",
+      "difficulty": 1,
+      "prepTimeMin": 5,
+      "tags": [
+        "menthe",
+        "agrumes",
+        "pétillant",
+        "classique"
+      ],
+      "ingredients": [
+        {
+          "id": "i5-1",
+          "name": "Feuilles de menthe fraîche",
+          "quantity": 10,
+          "unit": "piece"
+        },
+        {
+          "id": "i5-2",
+          "name": "Jus de citron vert",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "id": "i5-3",
+          "name": "Sirop de sucre de canne",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "i5-4",
+          "name": "Eau gazeuse",
+          "quantity": 180,
+          "unit": "ml"
+        }
+      ],
+      "createdAt": "2026-10-22T16:45:00.000Z",
+      "favorite": true
+    },
+    {
+      "id": "6",
+      "name": "Citronnade au Gingembre Frais",
+      "type": "mocktail",
+      "method": "Infusion et presse à froid",
+      "description": "Boisson tonique et désaltérante équilibrant l'acidité du citron jaune et le piquant vif du gingembre frais râpé.",
+      "imageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 300,
+      "yieldUnit": "ml",
+      "difficulty": 2,
+      "prepTimeMin": 8,
+      "tags": [
+        "gingembre",
+        "citron",
+        "tonique"
+      ],
+      "ingredients": [
+        {
+          "id": "i6-1",
+          "name": "Jus de citron jaune",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "id": "i6-2",
+          "name": "Gingembre frais râpé",
+          "quantity": 12,
+          "unit": "g"
+        },
+        {
+          "id": "i6-3",
+          "name": "Miel d'acacia",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "id": "i6-4",
+          "name": "Eau plate fraîche",
+          "quantity": 230,
+          "unit": "ml"
+        }
+      ],
+      "createdAt": "2026-10-25T11:10:00.000Z",
+      "favorite": false
+    },
+    {
+      "id": "7",
+      "name": "Shirley Temple Artisanal",
+      "type": "mocktail",
+      "method": "Assemblage direct sur glaçons",
+      "description": "Mocktail rétro pétillant associant sirop de grenadine maison, ginger ale et une touche de citron vert.",
+      "imageUrl": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 240,
+      "yieldUnit": "ml",
+      "difficulty": 1,
+      "prepTimeMin": 3,
+      "tags": [
+        "grenadine",
+        "pétillant",
+        "fruité"
+      ],
+      "ingredients": [
+        {
+          "id": "i7-1",
+          "name": "Sirop de grenadine",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "id": "i7-2",
+          "name": "Jus de citron vert",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "i7-3",
+          "name": "Ginger ale",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "id": "i7-4",
+          "name": "Cerise confite",
+          "quantity": 1,
+          "unit": "piece"
+        }
+      ],
+      "createdAt": "2026-10-28T17:30:00.000Z",
+      "favorite": false
+    },
+    {
+      "id": "8",
+      "name": "Piña Colada Sans Alcool",
+      "type": "mocktail",
+      "method": "Mixage au blender",
+      "description": "Création tropicale onctueuse préparée avec du jus d'ananas frais, de la crème de coco et de la glace pilée.",
+      "imageUrl": "https://images.unsplash.com/photo-1546171753-97d7676e4602?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 260,
+      "yieldUnit": "ml",
+      "difficulty": 2,
+      "prepTimeMin": 5,
+      "tags": [
+        "tropical",
+        "coco",
+        "ananas",
+        "onctueux"
+      ],
+      "ingredients": [
+        {
+          "id": "i8-1",
+          "name": "Jus d'ananas frais",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "id": "i8-2",
+          "name": "Crème de coco",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "id": "i8-3",
+          "name": "Sirop de canne",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "i8-4",
+          "name": "Glaçons pilés",
+          "quantity": 80,
+          "unit": "g"
+        }
+      ],
+      "createdAt": "2026-11-01T15:00:00.000Z",
+      "favorite": true
+    },
+    {
+      "id": "9",
+      "name": "Spritz Botanique Agrumes",
+      "type": "mocktail",
+      "method": "Service sur glace en verre ballon",
+      "description": "Apéritif sans alcool vif et aromatique aux agrumes amers, romarin frais et eau pétillante.",
+      "imageUrl": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80",
+      "yieldAmount": 220,
+      "yieldUnit": "ml",
+      "difficulty": 2,
+      "prepTimeMin": 4,
+      "tags": [
+        "botanique",
+        "agrumes",
+        "pétillant"
+      ],
+      "ingredients": [
+        {
+          "id": "i9-1",
+          "name": "Concentré d'orange amère",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "id": "i9-2",
+          "name": "Jus de pamplemousse rose",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "id": "i9-3",
+          "name": "Eau pétillante",
+          "quantity": 130,
+          "unit": "ml"
+        },
+        {
+          "id": "i9-4",
+          "name": "Brin de romarin",
+          "quantity": 1,
+          "unit": "piece"
+        }
+      ],
+      "createdAt": "2026-11-03T18:10:00.000Z",
+      "favorite": false
+    }
+  ],
+  "ratings": [
+    {
+      "id": "r1",
+      "recipeId": "1",
+      "score": 5,
+      "note": "Extraction très propre, belle clarté aromatique sur la bergamote.",
+      "tasterName": "Camille Laurent",
+      "date": "2026-11-05T09:10:00.000Z"
+    },
+    {
+      "id": "r2",
+      "recipeId": "1",
+      "score": 5,
+      "note": "Le ratio 1:16 est idéal pour ce grain éthiopien, aucune astringence.",
+      "tasterName": "Lucas Moreau",
+      "date": "2026-11-06T10:30:00.000Z"
+    },
+    {
+      "id": "r3",
+      "recipeId": "2",
+      "score": 4,
+      "note": "Corps généreux et crema persistante, parfait pour le matin.",
+      "tasterName": "Nadia Benali",
+      "date": "2026-11-07T08:45:00.000Z"
+    },
+    {
+      "id": "r4",
+      "recipeId": "2",
+      "score": 5,
+      "note": "Équilibre remarquable entre acidité fine et amertume chocolatée.",
+      "tasterName": "Thomas Petit",
+      "date": "2026-11-08T11:20:00.000Z"
+    },
+    {
+      "id": "r5",
+      "recipeId": "3",
+      "score": 4,
+      "note": "Très doux sur glace, un peu plus d'eau le rend encore plus léger.",
+      "tasterName": "Claire Dubois",
+      "date": "2026-11-09T15:00:00.000Z"
+    },
+    {
+      "id": "r6",
+      "recipeId": "3",
+      "score": 5,
+      "note": "Aucune amertume, texture soyeuse après 14 heures d'infusion.",
+      "tasterName": "Yassine Mansour",
+      "date": "2026-11-10T16:15:00.000Z"
+    },
+    {
+      "id": "r7",
+      "recipeId": "4",
+      "score": 4,
+      "note": "La cardamome apporte une touche chaleureuse très réussie.",
+      "tasterName": "Amélie Girard",
+      "date": "2026-11-11T09:50:00.000Z"
+    },
+    {
+      "id": "r8",
+      "recipeId": "5",
+      "score": 5,
+      "note": "Ultra frais, équilibre parfait entre le citron vert et la menthe.",
+      "tasterName": "Julien Mercier",
+      "date": "2026-11-12T18:20:00.000Z"
+    },
+    {
+      "id": "r9",
+      "recipeId": "5",
+      "score": 5,
+      "note": "Indétrônable lors des dégustations d'été, très désaltérant.",
+      "tasterName": "Sophie Bernard",
+      "date": "2026-11-13T19:05:00.000Z"
+    },
+    {
+      "id": "r10",
+      "recipeId": "6",
+      "score": 4,
+      "note": "Gingembre bien présent et miel discret, réveille immédiatement.",
+      "tasterName": "Mehdi Trabelsi",
+      "date": "2026-11-14T14:30:00.000Z"
+    },
+    {
+      "id": "r11",
+      "recipeId": "6",
+      "score": 5,
+      "note": "Excellent équilibre acide-sucré, à servir bien glacé.",
+      "tasterName": "Inès Haddad",
+      "date": "2026-11-15T16:00:00.000Z"
+    },
+    {
+      "id": "r12",
+      "recipeId": "7",
+      "score": 3,
+      "note": "Gourmand et pétillant, un peu sucré si on aime les profils secs.",
+      "tasterName": "Antoine Lefèvre",
+      "date": "2026-11-16T17:40:00.000Z"
+    },
+    {
+      "id": "r13",
+      "recipeId": "8",
+      "score": 5,
+      "note": "Onctueux à souhait, l'ananas frais fait toute la différence.",
+      "tasterName": "Léa Fontaine",
+      "date": "2026-11-17T15:25:00.000Z"
+    },
+    {
+      "id": "r14",
+      "recipeId": "8",
+      "score": 4,
+      "note": "Texture veloutée et parfum exotique très naturel.",
+      "tasterName": "Hugo Chevalier",
+      "date": "2026-11-18T16:50:00.000Z"
+    },
+    {
+      "id": "r15",
+      "recipeId": "9",
+      "score": 4,
+      "note": "Amertume élégante et finale herbacée grâce au romarin.",
+      "tasterName": "Manon Rousseau",
+      "date": "2026-11-19T18:45:00.000Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
