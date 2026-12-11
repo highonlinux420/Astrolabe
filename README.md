@@ -1,6 +1,6 @@
 # L'Astrolabe — Le labo des cafés et mocktails
 
-Application Angular 22 dédiée à la création, au calibrage de ratios et à la dégustation de recettes de **café de spécialité** et de **mocktails strictement sans alcool**.
+Application Angular 22 dédiée à la création, au calibrage de ratios et à la dégustation de recettes de **café de spécialité** et de **mocktails**.
 
 ## Installation et lancement
 
@@ -47,19 +47,3 @@ src/app/
     ├── dashboard/          # Tableau de bord analytique (moyennes par type, top 3)
     └── auth/               # Connexion simulée (Admin / Visiteur)
 ```
-
-## Correspondance avec la grille d'évaluation
-
-| Critère | Implémentation | Fichiers clés |
-| --- | --- | --- |
-| **1. Fonctionnalités testées** | CRUD complet + tests unitaires services, pipes et composant | `src/app/core/services/*.spec.ts`, `src/app/shared/pipes/pipes.spec.ts`, `src/app/features/recipes/recipe-card/recipe-card.component.spec.ts` |
-| **2. Clarté du code** | TypeScript `strict: true`, interfaces dédiées, petits composants | `tsconfig.json`, `src/app/models/*.ts` |
-| **3. Design** | Tailwind CSS, palette café/crème/laiton/menthe, états vide/chargement | `src/styles.css`, `src/app/shared/components/navbar.component.ts` |
-| **4. Directives & Pipes** | Built-in (`ngClass`, `ngStyle`, `@if/@for`, `date`, `uppercase`, `titlecase`, `number`, `async`, `json`) + 4 pipes + 4 directives | `src/app/shared/pipes/*.ts`, `src/app/shared/directives/*.ts` |
-| **5. Composants Angular** | Plus de 15 composants standalone spécialisés | `src/app/shared/components/*`, `src/app/features/**/*` |
-| **6. Composants imbriqués** | 3 niveaux avec `@Input`/`@Output` (`RecipeList > RecipeCard > RatingStars` et `RecipeDetail > IngredientList > IngredientItem`) | `src/app/features/recipes/*` |
-| **7. Services partagés** | 7 services `providedIn: 'root'` avec injection inter-services | `src/app/core/services/*.ts` |
-| **8. Formulaires & validation** | Reactive Form + `FormArray` + 4 validateurs custom + validateur async + Template-driven | `src/app/features/recipes/recipe-form/*`, `src/app/features/recipes/validators/*`, `src/app/features/auth/login/*` |
-| **9. Routage** | Lazy loading, paramètres `:id`, `canActivate`, `canDeactivate`, `routerLinkActive`, `**` | `src/app/app.routes.ts`, `src/app/core/guards/*.ts` |
-| **10. Services HTTP** | `json-server` (`db.json`), `HttpClient`, `catchError`, intercepteur | `db.json`, `proxy.conf.json`, `src/app/core/interceptors/http-error.interceptor.ts` |
-| **11. Questions de cours** | Fiche de révision complète avec extraits du projet | `docs/COURSE_QUESTIONS.md` |
